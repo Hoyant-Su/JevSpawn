@@ -37,3 +37,10 @@ auth.json
 !/src/jev_spawn/configs/*.json
 /configs/*
 !/configs/shared.yaml
+
+!/benchmark/
+/benchmark/*
+!/benchmark/datasets.json
+!/benchmark/data/
+/benchmark/data/*
+!/benchmark/data/*.jsonl

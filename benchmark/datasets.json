@@ -1,0 +1,34 @@
+{
+  "ppnl": {
+    "file": "data/ppnl.jsonl",
+    "samples": 1136
+  },
+  "lmrlgym_maze": {
+    "file": "data/lmrlgym_maze.jsonl",
+    "samples": 25
+  },
+  "llfbench_gridworld": {
+    "file": "data/llfbench_gridworld.jsonl",
+    "samples": 100
+  },
+  "textarena_lightsout": {
+    "file": "data/textarena_lightsout.jsonl",
+    "samples": 100
+  },
+  "textarena_rushhour": {
+    "file": "data/textarena_rushhour.jsonl",
+    "samples": 100
+  },
+  "textarena_sokoban": {
+    "file": "data/textarena_sokoban.jsonl",
+    "samples": 100
+  },
+  "korgym_2048": {
+    "file": "data/korgym_2048.jsonl",
+    "samples": 100
+  },
+  "korgym_nullify": {
+    "file": "data/korgym_nullify.jsonl",
+    "samples": 100
+  }
+}
